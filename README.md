@@ -2,7 +2,7 @@
 
 NullLeak is an educational local proxy that pseudonymizes detected personal information before a message is sent to Google's Gemini API. A bundled ONNX token-classification model finds spans; the application replaces each span with a request-local marker, sends the edited message, and restores markers in Gemini's response.
 
-![NullLeak architecture diagram](docs/architecture.png)
+![NullLeak dashboard](docs/architecture.png)
 
 ```text
 Browser / Streamlit
@@ -16,6 +16,9 @@ FastAPI -> local ONNX NER -> [EMAIL_1], [FIRSTNAME_1], ...
                                            |
                                       restored reply
 ```
+
+![NullLeak dashboard](docs/dashboard.png)
+
 
 ## How it works
 
